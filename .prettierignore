@@ -1,0 +1,13 @@
+email_template.html
+adaptivecard.json
+slackreport.json
+.nextflow*
+work/
+data/
+results/
+.DS_Store
+testdata/
+testing/
+testing*
+*.pyc
+bin/
